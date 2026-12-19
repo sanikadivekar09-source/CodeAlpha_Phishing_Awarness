@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 20px;
+    color: #222;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #cccccc;
+}
+
+h1 {
+    color: #174ea6;
+    text-align: center;
+}
+
+h2 {
+    color: #d35400;
+    margin-top: 25px;
+}
+
+p, li {
+    line-height: 1.7;
+}
+
+button {
+    background: #174ea6;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
